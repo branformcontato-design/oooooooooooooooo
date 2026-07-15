@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "functions": {
+    "api/supabase.js": {
+      "maxDuration": 20
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/supabase",
+      "destination": "/api/supabase.js"
+    }
+  ]
+}

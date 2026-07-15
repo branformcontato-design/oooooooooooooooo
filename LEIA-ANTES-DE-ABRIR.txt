@@ -1,0 +1,14 @@
+NAO ABRA O index.html DIRETO.
+
+Para testar no computador:
+1. Clique duas vezes em INICIAR-GESTAO-PRO.bat
+2. O navegador vai abrir em http://localhost:3000
+3. Use o sistema por esse link.
+4. Deixe a janela preta aberta enquanto estiver usando.
+
+Para publicar para clientes:
+- Suba todos os arquivos em uma hospedagem com suporte a API.
+- Vercel: usa api/supabase.js.
+- Hostinger/cPanel com PHP: usa api/supabase.php.
+
+Abrir por file:/// quebra login com Supabase.

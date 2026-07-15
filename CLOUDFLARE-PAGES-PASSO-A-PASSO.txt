@@ -1,0 +1,26 @@
+PASSO A PASSO PARA PUBLICAR NO CLOUDFLARE PAGES
+
+1. Entre em https://dash.cloudflare.com
+2. Va em Workers & Pages.
+3. Clique em Create application.
+4. Escolha Pages.
+5. Escolha Upload assets / Direct Upload.
+6. Envie o conteudo desta pasta inteira.
+   Importante: envie index.html, icons, manifest, service-worker.js e tambem a pasta functions.
+7. Aguarde publicar.
+8. Abra o link https://seu-projeto.pages.dev
+9. Na tela de login, clique em Testar conexao.
+10. O certo e aparecer proxy 200.
+11. Faca login.
+
+NAO abra index.html direto no computador.
+NAO envie somente o index.html.
+Tem que subir a pasta inteira com functions/api/supabase.js.
+
+Se usar GitHub:
+1. Crie um repositorio.
+2. Envie todos os arquivos desta pasta para o repositorio.
+3. No Cloudflare Pages, conecte esse repositorio.
+4. Build command: deixe vazio.
+5. Build output directory: /
+6. Deploy.

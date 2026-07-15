@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^supabase$ supabase.php [L,QSA]
